@@ -1,4 +1,4 @@
-# ## FRAMIC AI
+## FRAMIC AI
 
 ### Platform
 - [Home](Home)
